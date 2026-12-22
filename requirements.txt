@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+scikit-learn
+folium>=0.15
+requests
+python-dotenv
+# only needed for path B (sampling OSM roads yourself)
+geopandas>=0.14
+shapely>=2.0
+pyogrio

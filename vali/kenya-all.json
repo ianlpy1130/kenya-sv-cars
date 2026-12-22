@@ -1,0 +1,21 @@
+{
+  "countryCodes": ["KE"],
+  "distributionStrategy": {
+    "key": "EvenlyByDistanceWithinCountry",
+    "fixedMinDistance": 250
+  },
+  "globalLocationFilter": "DescriptionLength gt -1",
+  "output": {
+    "locationTags": [
+      "YearMonth",
+      "ResolutionHeight",
+      "HighwayType",
+      "WayId",
+      "SubdivisionCode",
+      "IsScout",
+      "DescriptionLength",
+      "DrivingDirectionAngle"
+    ],
+    "panoIdCountryCodes": ["KE"]
+  }
+}
